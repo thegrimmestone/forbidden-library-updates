@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.19",
-  "version": "0.0.19",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.19.zip",
-  "checksum": "7eea96ac6e2a195478899b6b7fdb5be103736ef54f63901de666de94e0ec6e4c",
+  "bundleId": "0.0.20",
+  "version": "0.0.20",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.20.zip",
+  "checksum": "7bb179b8ef428a427b50fd3de3eced149560ea3f04f80fb910bf0da697d05ac2",
   "minAppVersion": "1.0.0",
-  "notes": "Second Bell casts buffs before Marginalia; Patient Night dream only spent on an hour+ absence"
+  "notes": "The Marginalia: story tab with sealed pages, one chapter unseals per Apocrypha received (chapters unwritten — the author is coming)"
 }
