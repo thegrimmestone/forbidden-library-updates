@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.14",
-  "version": "0.0.14",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.14.zip",
-  "checksum": "ac59015bc79acd819446aba7b3d0f6d2bd9c78172cab988bc55178351b7f68fa",
+  "bundleId": "0.0.15",
+  "version": "0.0.15",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.15.zip",
+  "checksum": "d7d4097fb71c4debb43e28c4da437b688d6a32c00e0a703d72a74c257fadf4a1",
   "minAppVersion": "1.0.0",
-  "notes": "Tap deeds synced to space: 100/500/1500/5000/10000, tap payouts, finale 1% run mana; retroactive unlocks on load"
+  "notes": "Familiars tab states each familiar cooldown (base 20s), updating live as training/Edicts/grimoires reduce it"
 }
