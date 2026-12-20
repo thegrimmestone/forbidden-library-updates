@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.6",
-  "version": "0.0.6",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.6.zip",
-  "checksum": "f86987edfe52a39c514a1dcc17f36b066c15371dc434e61745c63b7bd827ced6",
+  "bundleId": "0.0.7",
+  "version": "0.0.7",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.7.zip",
+  "checksum": "32968a3c5602d7ae6069bc692ce8e8bba047ff06d305a18d4d8ea299224da49d",
   "minAppVersion": "1.0.0",
-  "notes": "Secret achievements (11 hidden deeds, tome-tapping series to 100,000 taps granting 1% of run mana per tap); spells kept modest: power soft-cap x2, duration soft-cap x2.5, total CDR cap 90%, Night Ink/Glimpse flat as stated"
+  "notes": "Spell tuning (Matt): Marginalia 5 minutes of production, 15 minute cooldown; other spells 30-50% stronger (Candleflare x2.5, Deep Reading x5, Night Ink costs x0.35, Rewrite Glimpse +35%), cooldowns unchanged, soft caps/CDR cap kept"
 }
