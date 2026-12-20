@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.16",
-  "version": "0.0.16",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.16.zip",
-  "checksum": "32506cd733f2979dac3392083fad8f499656c691ebec5a68420add0bd7e7dc27",
+  "bundleId": "0.0.17",
+  "version": "0.0.17",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.17.zip",
+  "checksum": "7b0878c6ac09a37ecb2b059d9f744ee4206810129f73d90279d25a85c7c38fa3",
   "minAppVersion": "1.0.0",
-  "notes": "A secret, for the persistent"
+  "notes": "Five strange tomes whose actives trigger when you tap the book"
 }
