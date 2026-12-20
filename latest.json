@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.5",
-  "version": "0.0.5",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.5.zip",
-  "checksum": "4fff1ab23b5f1f69a3d21be542188d8e39549c80a1546c07981959bd85500bf0",
+  "bundleId": "0.0.6",
+  "version": "0.0.6",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.6.zip",
+  "checksum": "f86987edfe52a39c514a1dcc17f36b066c15371dc434e61745c63b7bd827ced6",
   "minAppVersion": "1.0.0",
   "notes": "Secret achievements (11 hidden deeds, tome-tapping series to 100,000 taps granting 1% of run mana per tap); spells kept modest: power soft-cap x2, duration soft-cap x2.5, total CDR cap 90%, Night Ink/Glimpse flat as stated"
 }
