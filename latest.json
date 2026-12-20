@@ -1,1 +1,8 @@
-{"bundleId":"0.0.0","checksum":"0000000000000000000000000000000000000000000000000000000000000000","minAppVersion":"1.0.0","notes":"PLACEHOLDER manifest — no bundle published yet. bundleId 0.0.0 is never newer than the built-in 0.0.1, so no download is triggered.","url":"https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.0.zip","version":"0.0.0"}
+{
+  "bundleId": "0.0.1",
+  "version": "0.0.1",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.1.zip",
+  "checksum": "1d713a1aec338e42a2687924238f7a3e7fdac43a91456a2f109ca77782e6dad8",
+  "minAppVersion": "1.0.0",
+  "notes": "First release"
+}
