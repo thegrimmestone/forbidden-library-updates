@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.12",
-  "version": "0.0.12",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.12.zip",
-  "checksum": "91f38a8fdadaf5f63cbf3403d1ae08e9c3d642c48218a7e4814132a59fe5c084",
+  "bundleId": "0.0.13",
+  "version": "0.0.13",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.13.zip",
+  "checksum": "f23e3e73780ff538bcd6667c14adef7baf7f1fb8ae77ba5f6f8744019b85becf",
   "minAppVersion": "1.0.0",
-  "notes": "Familiars, Tomes, Edicts and Records are full sidebar tabs now"
+  "notes": "Edicts back in Rewrite; title bar removed, HUD fits without clipping"
 }
