@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.7",
-  "version": "0.0.7",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.7.zip",
-  "checksum": "32968a3c5602d7ae6069bc692ce8e8bba047ff06d305a18d4d8ea299224da49d",
+  "bundleId": "0.0.8",
+  "version": "0.0.8",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.8.zip",
+  "checksum": "1a1160eeb8f09b31d426f2b8c26625df55fc0b1c641a0ed0b09d4a16c57ba798",
   "minAppVersion": "1.0.0",
-  "notes": "Spell tuning (Matt): Marginalia 5 minutes of production, 15 minute cooldown; other spells 30-50% stronger (Candleflare x2.5, Deep Reading x5, Night Ink costs x0.35, Rewrite Glimpse +35%), cooldowns unchanged, soft caps/CDR cap kept"
+  "notes": "Rewrite panel shows next-Chapter progress: Next Chapter at X run mana (Y to go), counting chapter-gain bonuses"
 }
