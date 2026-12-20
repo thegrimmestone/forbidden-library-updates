@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.1",
-  "version": "0.0.1",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.1.zip",
-  "checksum": "1d713a1aec338e42a2687924238f7a3e7fdac43a91456a2f109ca77782e6dad8",
+  "bundleId": "0.0.2",
+  "version": "0.0.2",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.2.zip",
+  "checksum": "87a32893990d653aa45909f139aacacf05e9772305fcbc6693c608b531b482aa",
   "minAppVersion": "1.0.0",
-  "notes": "First release"
+  "notes": "Skill tree restyled to match the space"
 }
