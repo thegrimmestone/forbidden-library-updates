@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.17",
-  "version": "0.0.17",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.17.zip",
-  "checksum": "7b0878c6ac09a37ecb2b059d9f744ee4206810129f73d90279d25a85c7c38fa3",
+  "bundleId": "0.0.18",
+  "version": "0.0.18",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.18.zip",
+  "checksum": "f6809e4b19413c26aff627718b973098cdade7da8b788a2252a877a51e93227f",
   "minAppVersion": "1.0.0",
-  "notes": "Five strange tomes whose actives trigger when you tap the book"
+  "notes": "Every tome renamed to the Tome of pattern"
 }
