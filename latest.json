@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.3",
-  "version": "0.0.3",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.3.zip",
-  "checksum": "b36cfe8aebdc2a4aa77b6839acf62ac8bcd9618375cf92b665e8151f4b4f1900",
+  "bundleId": "0.0.4",
+  "version": "0.0.4",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.4.zip",
+  "checksum": "5edc87d780506b8674809ec462bda118cd804986a3a2e4dfe07b99f581607e4c",
   "minAppVersion": "1.0.0",
-  "notes": "238 upgrades, 43 Edicts, Apocrypha reset, 9 grimoires with passive/active bonuses, skill caps, slower pacing"
+  "notes": "Secret achievements: 11 hidden deeds with unique bonuses, tome-tapping series to 100,000 taps granting 1% of run mana per tap"
 }
