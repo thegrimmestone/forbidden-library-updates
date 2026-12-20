@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.11",
-  "version": "0.0.11",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.11.zip",
-  "checksum": "d582becb1ca1e4f948f68ff92970f0d1befdfb3794920496c15b7dd45d7c0ff1",
+  "bundleId": "0.0.12",
+  "version": "0.0.12",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.12.zip",
+  "checksum": "91f38a8fdadaf5f63cbf3403d1ae08e9c3d642c48218a7e4814132a59fe5c084",
   "minAppVersion": "1.0.0",
-  "notes": "No sideways scrolling: title/grid/card/records overflow fixed at phone widths"
+  "notes": "Familiars, Tomes, Edicts and Records are full sidebar tabs now"
 }
