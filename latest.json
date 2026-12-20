@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.10",
-  "version": "0.0.10",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.10.zip",
-  "checksum": "f60167d5c6596064836137e9e0e404af42b4911b613f7419347d0e40935e57e7",
+  "bundleId": "0.0.11",
+  "version": "0.0.11",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.11.zip",
+  "checksum": "d582becb1ca1e4f948f68ff92970f0d1befdfb3794920496c15b7dd45d7c0ff1",
   "minAppVersion": "1.0.0",
-  "notes": "Title fits one line; next-Chapter progress bar in header; Apocrypha hidden until unlocked; popout sidebar navigation with Options tab"
+  "notes": "No sideways scrolling: title/grid/card/records overflow fixed at phone widths"
 }
