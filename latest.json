@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.13",
-  "version": "0.0.13",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.13.zip",
-  "checksum": "f23e3e73780ff538bcd6667c14adef7baf7f1fb8ae77ba5f6f8744019b85becf",
+  "bundleId": "0.0.14",
+  "version": "0.0.14",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.14.zip",
+  "checksum": "ac59015bc79acd819446aba7b3d0f6d2bd9c78172cab988bc55178351b7f68fa",
   "minAppVersion": "1.0.0",
-  "notes": "Edicts back in Rewrite; title bar removed, HUD fits without clipping"
+  "notes": "Tap deeds synced to space: 100/500/1500/5000/10000, tap payouts, finale 1% run mana; retroactive unlocks on load"
 }
