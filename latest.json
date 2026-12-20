@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.9",
-  "version": "0.0.9",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.9.zip",
-  "checksum": "7441102c31232d698a534fcd545b1a9ce23249c39f0354f51823752bb6eed1ce",
+  "bundleId": "0.0.10",
+  "version": "0.0.10",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.10.zip",
+  "checksum": "f60167d5c6596064836137e9e0e404af42b4911b613f7419347d0e40935e57e7",
   "minAppVersion": "1.0.0",
-  "notes": "First Chapter at 1B run mana; Apocrypha Tree (secondary infinite tree, no spell-cooldown nodes); hidden 20s spell cooldown floor"
+  "notes": "Title fits one line; next-Chapter progress bar in header; Apocrypha hidden until unlocked; popout sidebar navigation with Options tab"
 }
