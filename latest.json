@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.2",
-  "version": "0.0.2",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.2.zip",
-  "checksum": "87a32893990d653aa45909f139aacacf05e9772305fcbc6693c608b531b482aa",
+  "bundleId": "0.0.3",
+  "version": "0.0.3",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.3.zip",
+  "checksum": "b36cfe8aebdc2a4aa77b6839acf62ac8bcd9618375cf92b665e8151f4b4f1900",
   "minAppVersion": "1.0.0",
-  "notes": "Skill tree restyled to match the space"
+  "notes": "238 upgrades, 43 Edicts, Apocrypha reset, 9 grimoires with passive/active bonuses, skill caps, slower pacing"
 }
