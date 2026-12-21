@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.26",
-  "version": "0.0.26",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.26.zip",
-  "checksum": "69c1c080aed828b912ca4aefe2980590989a74c4bed884f0cb6d7ad20e7366c7",
+  "bundleId": "0.0.27",
+  "version": "0.0.27",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.27.zip",
+  "checksum": "ac92a38f0c60e598975b1e1c5231cea51663e2c595a3f4a6a02aef51cd0fba44",
   "minAppVersion": "1.0.0",
-  "notes": "Common Arcana branch clarified: Greater Arcana and the Tome of Wisdom are explicitly untouched by it."
+  "notes": "The Pocket Edition joins the Apocrypha Tree: a small closed copy of the book beside your mana, tappable from every page."
 }
