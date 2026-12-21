@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.29",
-  "version": "0.0.29",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.29.zip",
-  "checksum": "1b95a24cd7b4d6b268d12001ec6854183cad90ca925c4b6a8fa7c5925438f875",
+  "bundleId": "0.0.30",
+  "version": "0.0.30",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.30.zip",
+  "checksum": "2d3622b39c0eee9ec6c05157c843937b1e587f4180b320b9755926f84fa11e4d",
   "minAppVersion": "1.0.0",
-  "notes": "The Pocket Edition taps silently now. It knows what it did."
+  "notes": "Records gains a Total Bonuses chart above the main stats: every aggregate bonus across upgrades, skills, Edicts and Apocrypha, with per-source breakdowns."
 }
