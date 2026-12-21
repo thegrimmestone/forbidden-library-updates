@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.28",
-  "version": "0.0.28",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.28.zip",
-  "checksum": "426059073bd4ff56b1aa35b4e1f1809d0c7a9266c64ef7d1e5dcc8eb7372f628",
+  "bundleId": "0.0.29",
+  "version": "0.0.29",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.29.zip",
+  "checksum": "1b95a24cd7b4d6b268d12001ec6854183cad90ca925c4b6a8fa7c5925438f875",
   "minAppVersion": "1.0.0",
-  "notes": "Edicts and Apocrypha nodes now state their current total value and what the next rank brings, in plain terms."
+  "notes": "The Pocket Edition taps silently now. It knows what it did."
 }
