@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.44",
-  "version": "0.0.44",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.44.zip",
-  "checksum": "5fb672f707856ffca89c08fe9fe32f14e55b09b0a734d25a3fbd0b45244b5d01",
+  "bundleId": "0.0.45",
+  "version": "0.0.45",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.45.zip",
+  "checksum": "2d376f18f360cd56519165b60dbe60d6189d4da4a5d1cbf18d75381ab5393b91",
   "minAppVersion": "1.0.0",
-  "notes": "Chapters are cycle-cumulative now: the threshold never resets between Rewrites, only at the Apocrypha."
+  "notes": "The next-Chapter bar reads the cycle threshold now, not the old per-run one."
 }
