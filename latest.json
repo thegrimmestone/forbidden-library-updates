@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.41",
-  "version": "0.0.41",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.41.zip",
-  "checksum": "7133bab3a6e88203f8d7e3ec344fb71f12f1f219b66f8bb2e0afbbb3536982c1",
+  "bundleId": "0.0.42",
+  "version": "0.0.42",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.42.zip",
+  "checksum": "6df2245c7c97825a34ffe9adb93a0fb4f048a02ca9fea101ffaa38ecc577d7de",
   "minAppVersion": "1.0.0",
-  "notes": "Marginalia triggers last of all — after the buffs, the spending, and the shelves."
+  "notes": "The Second Bell rings once per tap now — most effective spell first, Marginalia last. The flicker aims as it always did."
 }
