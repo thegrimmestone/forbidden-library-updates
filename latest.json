@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.31",
-  "version": "0.0.31",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.31.zip",
-  "checksum": "56a8bad778cac62f92f274edd281fa09af085f47cd66788245ae64c9b72702cd",
+  "bundleId": "0.0.32",
+  "version": "0.0.32",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.32.zip",
+  "checksum": "fce40a24701dcfdf2ba05a2bdf5e044d399c6ef6060e85161034ca72d4a04a19",
   "minAppVersion": "1.0.0",
-  "notes": "Total Bonuses chart, with cost rows reading as reductions: Cost Reduction: −X%."
+  "notes": "Lifetime mana now survives the Apocrypha. It is lifetime, after all."
 }
