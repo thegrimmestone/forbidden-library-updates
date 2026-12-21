@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.45",
-  "version": "0.0.45",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.45.zip",
-  "checksum": "2d376f18f360cd56519165b60dbe60d6189d4da4a5d1cbf18d75381ab5393b91",
+  "bundleId": "0.0.46",
+  "version": "0.0.46",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.46.zip",
+  "checksum": "3ada6ae2750386cfa2f95f0b60171a1c8015c7237f9a6cee8785c5f65d6895e6",
   "minAppVersion": "1.0.0",
-  "notes": "The next-Chapter bar reads the cycle threshold now, not the old per-run one."
+  "notes": "Chapter growth softened to 2% and Edict costs rescaled: every Edict is earnable within one cycle. No impassable walls."
 }
