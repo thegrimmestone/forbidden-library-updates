@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.46",
-  "version": "0.0.46",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.46.zip",
-  "checksum": "3ada6ae2750386cfa2f95f0b60171a1c8015c7237f9a6cee8785c5f65d6895e6",
+  "bundleId": "0.0.47",
+  "version": "0.0.47",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.47.zip",
+  "checksum": "3acbe84788a49bc57617bbd05cea05e8c7ec038993c25fb96be27950505ee156",
   "minAppVersion": "1.0.0",
-  "notes": "Chapter growth softened to 2% and Edict costs rescaled: every Edict is earnable within one cycle. No impassable walls."
+  "notes": "Common Arcana reductions scale exponentially now — Thorns and Tides approach zero without crossing it. No negative costs."
 }
