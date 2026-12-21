@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.32",
-  "version": "0.0.32",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.32.zip",
-  "checksum": "fce40a24701dcfdf2ba05a2bdf5e044d399c6ef6060e85161034ca72d4a04a19",
+  "bundleId": "0.0.33",
+  "version": "0.0.33",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.33.zip",
+  "checksum": "7f7beda7b5defbacd8031d38c2a3dc9c95a8ae3a5175c13db092c5523abd3ee4",
   "minAppVersion": "1.0.0",
-  "notes": "Lifetime mana now survives the Apocrypha. It is lifetime, after all."
+  "notes": "The Apocrypha has its own tab now — claim panel and tree together, hidden until unlocked."
 }
