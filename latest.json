@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.23",
-  "version": "0.0.23",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.23.zip",
-  "checksum": "8fdf31fb3547c064f0673142633b0116b605054026c06c966638b0ce209a0914",
+  "bundleId": "0.0.24",
+  "version": "0.0.24",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.24.zip",
+  "checksum": "4951188687fd300f310f5e41ac939755b81172b92e6bd2a2355bbdd4c1e3540d",
   "minAppVersion": "1.0.0",
-  "notes": "Tap reports tidied: mana, quip, and whatever else the tome feels like saying, each on its own line."
+  "notes": "Sorting menus: upgrades by what they improve (Shelf, Familiar, Spell, Production, Cost, Chapters); tomes by Common and Greater Arcana."
 }
