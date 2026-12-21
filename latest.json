@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.36",
-  "version": "0.0.36",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.36.zip",
-  "checksum": "3a5bca038c9976c23a900b70ae8ca4dae31fe739c9ceed78c834ee0566531265",
+  "bundleId": "0.0.37",
+  "version": "0.0.37",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.37.zip",
+  "checksum": "c5dff7f5c81a8c94443ec63ad027f03662880fba01ebd4a03aa60fbd3d0e4e2f",
   "minAppVersion": "1.0.0",
-  "notes": "Each Marginalia chapter grants its own themed tome. Waning Lights and Blackened Flames are bound; the rest arrive with their chapters."
+  "notes": "Marginalia tomes are Greater Arcana, hidden until their chapter unseals, each with its own deed."
 }
