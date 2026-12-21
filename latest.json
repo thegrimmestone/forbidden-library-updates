@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.37",
-  "version": "0.0.37",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.37.zip",
-  "checksum": "c5dff7f5c81a8c94443ec63ad027f03662880fba01ebd4a03aa60fbd3d0e4e2f",
+  "bundleId": "0.0.38",
+  "version": "0.0.38",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.38.zip",
+  "checksum": "688f26fb41eea5b777b2a647bce9e381f1c67789da93b34ed226a54375eca055",
   "minAppVersion": "1.0.0",
-  "notes": "Marginalia tomes are Greater Arcana, hidden until their chapter unseals, each with its own deed."
+  "notes": "Infinite skills wear an ∞ bubble opposite their level badge. Apocrypha nodes too."
 }
