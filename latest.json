@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.25",
-  "version": "0.0.25",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.25.zip",
-  "checksum": "337852c7b2a8a87bac269af836e8fe9592c60695842cf00d035c0f34d82af2d4",
+  "bundleId": "0.0.26",
+  "version": "0.0.26",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.26.zip",
+  "checksum": "69c1c080aed828b912ca4aefe2980590989a74c4bed884f0cb6d7ad20e7366c7",
   "minAppVersion": "1.0.0",
-  "notes": "A fourth Apocrypha branch: Common Arcana. Liturgy, Vestments, Concordance, and the Commonplace Book make ordinary covers considerably less ordinary."
+  "notes": "Common Arcana branch clarified: Greater Arcana and the Tome of Wisdom are explicitly untouched by it."
 }
