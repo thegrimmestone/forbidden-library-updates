@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.38",
-  "version": "0.0.38",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.38.zip",
-  "checksum": "688f26fb41eea5b777b2a647bce9e381f1c67789da93b34ed226a54375eca055",
+  "bundleId": "0.0.39",
+  "version": "0.0.39",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.39.zip",
+  "checksum": "c28e7beb667f0278ea53f2bbb05bac7d6634ba65600cb35d5cee6840bdef7efa",
   "minAppVersion": "1.0.0",
-  "notes": "Infinite skills wear an ∞ bubble opposite their level badge. Apocrypha nodes too."
+  "notes": "Marginalia tomes tap like Greater Arcana should: aim in the flicker, or burn a page."
 }
