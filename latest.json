@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.22",
-  "version": "0.0.22",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.22.zip",
-  "checksum": "63e682d93c968474966873470312f913912c1f7a69a307c12ab0b713f34752d7",
+  "bundleId": "0.0.23",
+  "version": "0.0.23",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.23.zip",
+  "checksum": "8fdf31fb3547c064f0673142633b0116b605054026c06c966638b0ce209a0914",
   "minAppVersion": "1.0.0",
-  "notes": "The Library keeps its counsel."
+  "notes": "Tap reports tidied: mana, quip, and whatever else the tome feels like saying, each on its own line."
 }
