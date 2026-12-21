@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.39",
-  "version": "0.0.39",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.39.zip",
-  "checksum": "c28e7beb667f0278ea53f2bbb05bac7d6634ba65600cb35d5cee6840bdef7efa",
+  "bundleId": "0.0.40",
+  "version": "0.0.40",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.40.zip",
+  "checksum": "1d3cd15f454bf3862375fc47935093a072bef6abc1ae0b833e7b6d05f724725b",
   "minAppVersion": "1.0.0",
-  "notes": "Marginalia tomes tap like Greater Arcana should: aim in the flicker, or burn a page."
+  "notes": "Aim in the flicker holds for the most effective spell — Marginalia after the buffs, not the first thing cast."
 }
