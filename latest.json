@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.34",
-  "version": "0.0.34",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.34.zip",
-  "checksum": "ac647a76634d3745f8c3d6c55cb0faebc26b528f281b4cd4a8568f8d1af9b8e4",
+  "bundleId": "0.0.35",
+  "version": "0.0.35",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.35.zip",
+  "checksum": "62938fa2714ed029bce60dc56c5b7ed2e64112865426ed4f419054cd23cccc05",
   "minAppVersion": "1.0.0",
-  "notes": "The Apocrypha tab appears only after the first claim; until then the claim panel waits in Rewrite."
+  "notes": "The Apocrypha Tree is an actual tree now, rooted by the Pocket Edition — bind the little book first."
 }
