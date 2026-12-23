@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.49",
-  "version": "0.0.49",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.49.zip",
-  "checksum": "101ca587518c3f058f16bddc2ffbd2b3b805eb0436b5c68f18f5856872c61511",
+  "bundleId": "0.0.50",
+  "version": "0.0.50",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.50.zip",
+  "checksum": "9431d03dee610b8d9c4b6895ee60a3945f0c8211251f10797fe74a5816475f1f",
   "minAppVersion": "1.0.0",
-  "notes": "Chapter wall repair: stale previous-cycle Chapter counts clamp to held + Edict-spent, so Chapters flow again after Apocrypha. Curve stays +1.5% per Chapter."
+  "notes": "Post-Apocrypha idle path fixed: Apocrypha pays x100 production each, Chapter bonus counts cycle earnings (spending on Edicts keeps it), familiars stay through Apocrypha, 250k starting mana, offline 60%/12h, Chapter growth +1%. Wisdom tap is a bonus again, not the only engine."
 }
