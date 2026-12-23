@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.47",
-  "version": "0.0.47",
-  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.47.zip",
-  "checksum": "3acbe84788a49bc57617bbd05cea05e8c7ec038993c25fb96be27950505ee156",
+  "bundleId": "0.0.48",
+  "version": "0.0.48",
+  "url": "https://thegrimmestone.github.io/forbidden-library-updates/bundles/0.0.48.zip",
+  "checksum": "72aea7007f5ed545dccbf221fbd51a296919e28a53812a489c0e370f01597e64",
   "minAppVersion": "1.0.0",
-  "notes": "Common Arcana reductions scale exponentially now — Thorns and Tides approach zero without crossing it. No negative costs."
+  "notes": "Chapter curve softened: +1.5% per Chapter instead of +2%. Late-cycle Chapters flow again; banked cycle mana re-derived, run mana pays retroactively at next Rewrite."
 }
